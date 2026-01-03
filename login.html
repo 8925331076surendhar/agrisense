@@ -279,7 +279,10 @@
             const savedUser = localStorage.getItem('custom_user');
             const savedPass = localStorage.getItem('custom_pass');
 
-            const isValidAdmin = (user === 'admin' && pass === 'admin123');
+            // Check for Admin Override
+            const adminPass = localStorage.getItem('admin_pass') || 'admin123';
+
+            const isValidAdmin = (user === 'admin' && pass === adminPass);
             const isValidCustom = (user === savedUser && pass === savedPass);
 
             if (isValidAdmin || isValidCustom) {

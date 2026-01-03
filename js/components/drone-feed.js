@@ -12,10 +12,10 @@ window.initDroneFeeds = function () {
 
     // All slots are now 'hybrid' (connectable)
     const cameras = [
-        { id: 'CAM-01', location: 'Drone/Mobile 1', status: 'standby' },
-        { id: 'CAM-02', location: 'Section A (East)', status: 'standby' },
-        { id: 'CAM-03', location: 'Section B (West)', status: 'standby' },
-        { id: 'CAM-04', location: 'Section B (South)', status: 'standby' }
+        { id: 'CAM-N', location: 'North Wing', status: 'standby' },
+        { id: 'CAM-E', location: 'East Wing', status: 'standby' },
+        { id: 'CAM-S', location: 'South Wing', status: 'standby' },
+        { id: 'CAM-W', location: 'West Wing', status: 'standby' }
     ];
 
     cameras.forEach((cam, index) => {

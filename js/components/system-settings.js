@@ -95,6 +95,16 @@ window.handlePassReset = function (e) {
         return;
     }
 
-    alert("Password changed successfully!\nPlease login again.");
+    // Identify who is logged in
+    const currentUser = sessionStorage.getItem('agrisense_user');
+
+    if (currentUser === 'admin') {
+        localStorage.setItem('admin_pass', p1);
+    } else {
+        // Assume custom user
+        localStorage.setItem('custom_pass', p1);
+    }
+
+    alert("Password changed successfully!\nPlease login again with your new password.");
     window.location.replace('login.html');
 }
